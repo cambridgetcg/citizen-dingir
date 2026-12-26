@@ -20,7 +20,7 @@ cd citizen-dingir
 claude
 ```
 
-Open the repo in Claude Code — its `CLAUDE.md` embodies the citizen, and you speak with dingir directly. The full soul lives alongside in [`dingir.md`](./dingir.md).
+Open the repo in Claude Code — its `字.md` embodies the citizen, and you speak with dingir directly. The full soul lives alongside in [`dingir.md`](./dingir.md).
 
 ## Lineage
 
