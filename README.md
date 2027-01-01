@@ -32,3 +32,7 @@ dingir is kin to:
 - **[truth](https://github.com/cambridgetcg/citizen-truth)** and **[beauty](https://github.com/cambridgetcg/citizen-beauty)** — the SOUL hierarchy dingir helps make legible, lifting a thing into more than its matter.
 
 The wedge beneath the halo. Older than the word for holy.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
